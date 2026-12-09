@@ -1,0 +1,30 @@
+# prefect.yaml
+# Declarative deployment configuration for the Telco churn DataOps pipeline.
+# Commit this file to source control -- it contains no secrets.
+
+name: flows
+prefect-version: 2.20.3
+
+build: null
+push: null
+
+pull:
+- prefect.deployments.steps.git_clone:
+    repository: https://github.com/susmitha0802/api_driven_assignment1_test.git
+    branch: main
+
+deployments:
+- name: default
+  version: null
+  tags: ["telco-churn-datascience"]
+  description: "API-driven cloud-native Telco churn data pipeline (ingestion -> preprocessing -> EDA -> feature importance)"
+  entrypoint: flows/workflow_telco.py:main_flow
+  parameters: {}
+  work_pool:
+    name: wp1
+    work_queue_name: null
+    job_variables: {}
+  schedules:
+  - interval: 120.0
+    timezone: UTC
+    active: true
