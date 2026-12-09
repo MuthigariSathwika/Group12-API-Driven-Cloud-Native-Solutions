@@ -174,4 +174,4 @@ def main_flow():
 if __name__ == "__main__":
     # Serve the flow as a long-running process on a schedule (matches
     # the interval declared in prefect.yaml for Cloud deployments).
-    main_flow.serve(name="telco-dataops", interval=120)
+    main_flow.serve(name="telco-dataops-test2", interval=120)

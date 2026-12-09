@@ -58,16 +58,17 @@ def run():
     settings.validate()
     results = []
 
+    flow_id = settings.PREFECT_FLOW_ID or (flows[0]["id"] if flows else None)
+    deployment_id = settings.PREFECT_DEPLOYMENT_ID or (deployments[0]["id"] if deployments else None)
+
     flows = _call("01_list_flows", "POST", "/flows/filter", 200, {"limit": 10}, results=results)
     deployments = _call("02_list_deployments", "POST", "/deployments/filter", 200, {"limit": 10}, results=results)
     _call("03_recent_flow_runs", "POST", "/flow_runs/filter", 200,
           {"limit": 5, "sort": "START_TIME_DESC",
            "flow_runs": {"state": {"type": {"any_": ["COMPLETED", "FAILED", "RUNNING"]}}}}, results=results)
     _call("04_logs", "POST", "/logs/filter", 200, {"limit": 5, "sort": "TIMESTAMP_DESC"}, results=results)
-    _call("05_run_count", "POST", "/flow_runs/count", 200, {}, results=results)
+    _call("05_run_count", "POST", "/flow_runs/count", 200, {"flows": { "id": {"any_": [flow_id]}}, "deployments": { "id": {"any_": [deployment_id]}}, "flow_runs": { "state": { "type": {"any_": ["COMPLETED"]}}}}, results=results)
 
-    flow_id = settings.PREFECT_FLOW_ID or (flows[0]["id"] if flows else None)
-    deployment_id = settings.PREFECT_DEPLOYMENT_ID or (deployments[0]["id"] if deployments else None)
     if flow_id:
         _call("06_flow_by_id", "GET", f"/flows/{flow_id}", 200, results=results)
     if deployment_id:
