@@ -1,0 +1,68 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "http://127.0.0.1:4200/api/deployments/filter",
+    "body": {
+      "limit": 10
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": [
+      {
+        "id": "7617541b-9fd0-42e6-8fab-5f3b57dc5fe3",
+        "created": "2026-12-06T08:20:29.700442Z",
+        "updated": "2026-12-06T08:20:29.697442Z",
+        "name": "telco-dataops-local",
+        "version": "3527ec8f0aef48339b0ca258989355bb",
+        "description": "Orchestrates the full Telco churn DataOps pipeline end to end:\n\n    Ingestion -> BasicStats -> Encoding -> Normalization -> Binning\n        -> ChiSquare -> Correlation -> PearsonCorrelation -> Visualization\n        -> FeatureImportance (Decision Tree + Random Forest)\n\nEach step is a plain, sequential Python function call -- Prefect\ntracks each as a task run automatically, no manual dependency\nwiring required.",
+        "flow_id": "a0471314-e6bc-4639-a3d1-f5485fdbea0a",
+        "paused": false,
+        "schedules": [
+          {
+            "id": "f7aa51af-cc74-4659-b7ff-871aabe6407d",
+            "created": "2026-12-06T08:20:29.712983Z",
+            "updated": "2026-12-06T08:20:29.713044Z",
+            "deployment_id": "7617541b-9fd0-42e6-8fab-5f3b57dc5fe3",
+            "schedule": {
+              "interval": 120.0,
+              "anchor_date": "2026-12-06T08:20:29.694933Z",
+              "timezone": "UTC"
+            },
+            "active": true,
+            "max_scheduled_runs": null,
+            "parameters": {},
+            "slug": null
+          }
+        ],
+        "concurrency_limit": null,
+        "global_concurrency_limit": null,
+        "concurrency_options": null,
+        "job_variables": {},
+        "parameters": {},
+        "tags": [],
+        "labels": {
+          "prefect.flow.id": "a0471314-e6bc-4639-a3d1-f5485fdbea0a"
+        },
+        "work_queue_name": null,
+        "work_queue_id": null,
+        "last_polled": "2026-12-06T08:22:47.972684Z",
+        "parameter_openapi_schema": {
+          "title": "Parameters",
+          "type": "object",
+          "properties": {}
+        },
+        "path": ".",
+        "pull_steps": [],
+        "entrypoint": "workflow_telco.py:main_flow",
+        "storage_document_id": null,
+        "infrastructure_document_id": null,
+        "created_by": null,
+        "updated_by": null,
+        "work_pool_name": null,
+        "status": "READY",
+        "enforce_parameter_schema": true
+      }
+    ]
+  }
+}

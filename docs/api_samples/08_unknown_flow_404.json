@@ -1,0 +1,13 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "http://127.0.0.1:4200/api/flows/88d2da5f-87e2-4686-9feb-250afc2d2579",
+    "body": null
+  },
+  "response": {
+    "status": 404,
+    "body": {
+      "detail": "Flow not found"
+    }
+  }
+}
