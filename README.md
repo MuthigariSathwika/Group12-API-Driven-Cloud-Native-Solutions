@@ -7,7 +7,10 @@ This project provides a Telco Customer Churn analysis pipeline with:
 - Prefect Cloud REST API helpers and a FastAPI wrapper;
 - generated charts in `output/`.
 
-The assignment report, methodology, results, and screenshots are documented in `Assignment 1.pdf`.
+## Dataset
+
+The source dataset is available on Kaggle: https://www.kaggle.com/datasets/blastchar/telco-customer-churn
+
 
 ## Project Layout
 
