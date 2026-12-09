@@ -1,33 +1,60 @@
 {
   "request": {
     "method": "GET",
-    "url": "http://127.0.0.1:4200/api/deployments/7617541b-9fd0-42e6-8fab-5f3b57dc5fe3",
+    "url": "https://api.prefect.cloud/api/accounts/d1a7e781-d9c6-405e-84ae-e6973a17590a/workspaces/4abb3e72-6ad0-41ae-bd0c-43156a5c1694/deployments/dd71c539-cf83-4ee7-90af-3d1d1ca7985c",
     "body": null
   },
   "response": {
     "status": 200,
     "body": {
-      "id": "7617541b-9fd0-42e6-8fab-5f3b57dc5fe3",
-      "created": "2026-12-06T08:20:29.700442Z",
-      "updated": "2026-12-06T08:20:29.697442Z",
-      "name": "telco-dataops-local",
-      "version": "3527ec8f0aef48339b0ca258989355bb",
+      "id": "dd71c539-cf83-4ee7-90af-3d1d1ca7985c",
+      "created": "2026-12-09T17:55:09.556907Z",
+      "updated": "2026-12-09T19:05:58.869421Z",
+      "infra_overrides": {},
+      "name": "telco-dataops-test2",
+      "version_id": "06b199fd-6886-71e9-8000-65899ed7e457",
+      "version": "dc1cd16d",
+      "version_info": {
+        "type": "vcs:git",
+        "version": "dc1cd16d",
+        "url": "https://github.com/susmitha0802/api_driven_assignment1_test.git",
+        "branch": "master",
+        "message": "Created workflow",
+        "commit_sha": "dc1cd16d5a6ee3699728bf600663a9075d1b9227",
+        "repository": "susmitha0802/api_driven_assignment1_test"
+      },
+      "branch": null,
+      "root": null,
+      "base": null,
       "description": "Orchestrates the full Telco churn DataOps pipeline end to end:\n\n    Ingestion -> BasicStats -> Encoding -> Normalization -> Binning\n        -> ChiSquare -> Correlation -> PearsonCorrelation -> Visualization\n        -> FeatureImportance (Decision Tree + Random Forest)\n\nEach step is a plain, sequential Python function call -- Prefect\ntracks each as a task run automatically, no manual dependency\nwiring required.",
-      "flow_id": "a0471314-e6bc-4639-a3d1-f5485fdbea0a",
+      "flow_id": "fcf02adc-f79b-48b3-9772-fbfd537d6fdd",
+      "schedule": {
+        "interval": 120.0,
+        "anchor_date": "2026-12-09T18:37:07.709106Z",
+        "timezone": "UTC"
+      },
+      "is_schedule_active": true,
       "paused": false,
+      "disabled": false,
+      "pending_claim": null,
       "schedules": [
         {
-          "id": "f7aa51af-cc74-4659-b7ff-871aabe6407d",
-          "created": "2026-12-06T08:20:29.712983Z",
-          "updated": "2026-12-06T08:20:29.713044Z",
-          "deployment_id": "7617541b-9fd0-42e6-8fab-5f3b57dc5fe3",
+          "id": "01982696-cbe8-46e0-9022-9a00dc80ef7a",
+          "created": "2026-12-09T18:37:10.487572Z",
+          "updated": "2026-12-09T19:05:34.751841Z",
+          "deployment_id": "dd71c539-cf83-4ee7-90af-3d1d1ca7985c",
           "schedule": {
             "interval": 120.0,
-            "anchor_date": "2026-12-06T08:20:29.694933Z",
+            "anchor_date": "2026-12-09T18:37:07.709106Z",
             "timezone": "UTC"
           },
           "active": true,
+          "last_scheduled_at": "2026-12-09T19:05:34.795117Z",
+          "soonest_scheduled_run": "2026-12-09T19:07:07.709105Z",
+          "latest_scheduled_run": "2026-12-09T21:07:07.709105Z",
+          "max_active_runs": null,
           "max_scheduled_runs": null,
+          "catchup": false,
           "parameters": {},
           "slug": null
         }
@@ -39,25 +66,34 @@
       "parameters": {},
       "tags": [],
       "labels": {
-        "prefect.flow.id": "a0471314-e6bc-4639-a3d1-f5485fdbea0a"
+        "prefect.flow.id": "fcf02adc-f79b-48b3-9772-fbfd537d6fdd"
       },
       "work_queue_name": null,
       "work_queue_id": null,
-      "last_polled": "2026-12-06T08:22:47.972684Z",
+      "last_polled": "2026-12-09T19:04:58.828382Z",
       "parameter_openapi_schema": {
-        "title": "Parameters",
         "type": "object",
+        "title": "Parameters",
         "properties": {}
       },
       "path": ".",
-      "pull_steps": [],
+      "pull_steps": null,
       "entrypoint": "workflow_telco.py:main_flow",
+      "manifest_path": null,
       "storage_document_id": null,
       "infrastructure_document_id": null,
-      "created_by": null,
-      "updated_by": null,
+      "created_by": {
+        "id": "e149cd71-afad-41af-850e-535846886281",
+        "type": "USER",
+        "display_value": "omega5-khitomer"
+      },
+      "updated_by": {
+        "id": "e149cd71-afad-41af-850e-535846886281",
+        "type": "USER",
+        "display_value": "omega5-khitomer"
+      },
       "work_pool_name": null,
-      "status": "READY",
+      "status": "NOT_READY",
       "enforce_parameter_schema": true
     }
   }

@@ -1,7 +1,7 @@
 {
   "request": {
     "method": "GET",
-    "url": "http://127.0.0.1:4200/api/flows/88d2da5f-87e2-4686-9feb-250afc2d2579",
+    "url": "https://api.prefect.cloud/api/accounts/d1a7e781-d9c6-405e-84ae-e6973a17590a/workspaces/4abb3e72-6ad0-41ae-bd0c-43156a5c1694/flows/be544d93-7f82-4200-9b33-3454958db400",
     "body": null
   },
   "response": {

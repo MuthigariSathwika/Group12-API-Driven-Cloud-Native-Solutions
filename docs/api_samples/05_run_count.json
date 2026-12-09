@@ -1,11 +1,35 @@
 {
   "request": {
     "method": "POST",
-    "url": "http://127.0.0.1:4200/api/flow_runs/count",
-    "body": {}
+    "url": "https://api.prefect.cloud/api/accounts/d1a7e781-d9c6-405e-84ae-e6973a17590a/workspaces/4abb3e72-6ad0-41ae-bd0c-43156a5c1694/flow_runs/count",
+    "body": {
+      "flows": {
+        "id": {
+          "any_": [
+            "fcf02adc-f79b-48b3-9772-fbfd537d6fdd"
+          ]
+        }
+      },
+      "deployments": {
+        "id": {
+          "any_": [
+            "dd71c539-cf83-4ee7-90af-3d1d1ca7985c"
+          ]
+        }
+      },
+      "flow_runs": {
+        "state": {
+          "type": {
+            "any_": [
+              "COMPLETED"
+            ]
+          }
+        }
+      }
+    }
   },
   "response": {
     "status": 200,
-    "body": 31
+    "body": 33
   }
 }

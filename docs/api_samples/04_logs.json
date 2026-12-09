@@ -1,7 +1,7 @@
 {
   "request": {
     "method": "POST",
-    "url": "http://127.0.0.1:4200/api/logs/filter",
+    "url": "https://api.prefect.cloud/api/accounts/d1a7e781-d9c6-405e-84ae-e6973a17590a/workspaces/4abb3e72-6ad0-41ae-bd0c-43156a5c1694/logs/filter",
     "body": {
       "limit": 5,
       "sort": "TIMESTAMP_DESC"
@@ -11,63 +11,63 @@
     "status": 200,
     "body": [
       {
-        "id": "01a24a72-aef9-7581-b721-3f3cafe6b7fe",
-        "created": "2026-12-06T08:22:39.610836Z",
-        "updated": "2026-12-06T08:22:39.610841Z",
-        "name": "prefect.flow_runs",
+        "id": "01a25c31-de20-7e13-b2cc-8fef9cbc56d4",
+        "created": "2026-12-09T19:05:01.728136Z",
+        "updated": "2026-12-09T19:05:01.728136Z",
+        "name": "prefect.flow_runs.runner",
         "level": 20,
-        "message": "Finished in state Completed()",
-        "timestamp": "2026-12-06T08:22:39.601403Z",
-        "flow_run_id": "01a24a70-baf5-7c91-a869-b06d97cfdbaa",
+        "message": "Completed submission of flow run '06b199fd-6ba6-70fd-8000-736d12e974f6'",
+        "timestamp": "2026-12-09T19:04:59.430392Z",
+        "flow_run_id": "06b199fd-6ba6-70fd-8000-736d12e974f6",
         "task_run_id": null,
         "worker_id": null
       },
       {
-        "id": "01a24a72-aef9-7b23-a835-784c644b8a02",
-        "created": "2026-12-06T08:22:39.610825Z",
-        "updated": "2026-12-06T08:22:39.610830Z",
+        "id": "01a25c31-d510-7031-811b-41e9aa968fa4",
+        "created": "2026-12-09T19:04:59.408987Z",
+        "updated": "2026-12-09T19:04:59.408987Z",
+        "name": "prefect.flow_runs.runner",
+        "level": 20,
+        "message": "Runner 'telco-dataops-test2' submitting flow run '06b199fd-6ba6-70fd-8000-736d12e974f6'",
+        "timestamp": "2026-12-09T19:04:58.975749Z",
+        "flow_run_id": "06b199fd-6ba6-70fd-8000-736d12e974f6",
+        "task_run_id": null,
+        "worker_id": null
+      },
+      {
+        "id": "01a25c30-935d-7970-ba34-5b9af8a7a82a",
+        "created": "2026-12-09T19:03:37.053649Z",
+        "updated": "2026-12-09T19:03:37.053649Z",
+        "name": "prefect.flow_runs.runner",
+        "level": 20,
+        "message": "Process for flow run 'vengeful-chital' exited cleanly.",
+        "timestamp": "2026-12-09T19:03:35.981829Z",
+        "flow_run_id": "06b199fd-6ba5-7e70-8000-05e6fe44e946",
+        "task_run_id": null,
+        "worker_id": null
+      },
+      {
+        "id": "01a25c30-8b4d-7591-a51b-5eeb211410d9",
+        "created": "2026-12-09T19:03:34.989483Z",
+        "updated": "2026-12-09T19:03:34.989483Z",
+        "name": "prefect.flow_runs",
+        "level": 20,
+        "message": "Finished in state Completed()",
+        "timestamp": "2026-12-09T19:03:33.555107Z",
+        "flow_run_id": "06b199fd-6ba5-7e70-8000-05e6fe44e946",
+        "task_run_id": null,
+        "worker_id": null
+      },
+      {
+        "id": "01a25c30-85dd-7c33-b30f-40c2991ebba4",
+        "created": "2026-12-09T19:03:33.597950Z",
+        "updated": "2026-12-09T19:03:33.597950Z",
         "name": "prefect.flow_runs",
         "level": 20,
         "message": "Telco churn DataOps pipeline complete",
-        "timestamp": "2026-12-06T08:22:39.474810Z",
-        "flow_run_id": "01a24a70-baf5-7c91-a869-b06d97cfdbaa",
+        "timestamp": "2026-12-09T19:03:33.180622Z",
+        "flow_run_id": "06b199fd-6ba5-7e70-8000-05e6fe44e946",
         "task_run_id": null,
-        "worker_id": null
-      },
-      {
-        "id": "01a24a72-aef8-715c-8bfb-d4aecfe0330b",
-        "created": "2026-12-06T08:22:39.610812Z",
-        "updated": "2026-12-06T08:22:39.610819Z",
-        "name": "prefect.task_runs",
-        "level": 20,
-        "message": "Finished in state Completed()",
-        "timestamp": "2026-12-06T08:22:39.471374Z",
-        "flow_run_id": "01a24a70-baf5-7c91-a869-b06d97cfdbaa",
-        "task_run_id": "01a24a72-a896-736a-9d59-1a04bae76a43",
-        "worker_id": null
-      },
-      {
-        "id": "01a24a72-aef8-7c77-8fcd-ab5cc588c939",
-        "created": "2026-12-06T08:22:39.610775Z",
-        "updated": "2026-12-06T08:22:39.610803Z",
-        "name": "prefect.task_runs",
-        "level": 20,
-        "message": "Feature importance complete: DT top=Contract, RF top=tenure",
-        "timestamp": "2026-12-06T08:22:39.468866Z",
-        "flow_run_id": "01a24a70-baf5-7c91-a869-b06d97cfdbaa",
-        "task_run_id": "01a24a72-a896-736a-9d59-1a04bae76a43",
-        "worker_id": null
-      },
-      {
-        "id": "01a24a72-acc6-770a-8250-6141198f9ac4",
-        "created": "2026-12-06T08:22:39.048236Z",
-        "updated": "2026-12-06T08:22:39.048242Z",
-        "name": "prefect.task_runs",
-        "level": 20,
-        "message": "Running FeatureImportanceMLAlgorithms task...",
-        "timestamp": "2026-12-06T08:22:37.979545Z",
-        "flow_run_id": "01a24a70-baf5-7c91-a869-b06d97cfdbaa",
-        "task_run_id": "01a24a72-a896-736a-9d59-1a04bae76a43",
         "worker_id": null
       }
     ]

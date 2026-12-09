@@ -1,7 +1,7 @@
 {
   "request": {
     "method": "POST",
-    "url": "http://127.0.0.1:4200/api/flows/filter",
+    "url": "https://api.prefect.cloud/api/accounts/d1a7e781-d9c6-405e-84ae-e6973a17590a/workspaces/4abb3e72-6ad0-41ae-bd0c-43156a5c1694/flows/filter",
     "body": {
       "limit": 10
     }
@@ -10,12 +10,20 @@
     "status": 200,
     "body": [
       {
-        "id": "a0471314-e6bc-4639-a3d1-f5485fdbea0a",
-        "created": "2026-12-06T08:20:29.679512Z",
-        "updated": "2026-12-06T08:20:29.679539Z",
+        "id": "fcf02adc-f79b-48b3-9772-fbfd537d6fdd",
+        "created": "2026-12-08T19:21:33.540219Z",
+        "updated": "2026-12-08T19:21:33.540226Z",
         "name": "telco-churn-dataops-pipeline",
         "tags": [],
-        "labels": {}
+        "labels": {},
+        "created_by": {
+          "id": "e149cd71-afad-41af-850e-535846886281",
+          "type": "USER",
+          "display_value": "omega5-khitomer"
+        },
+        "updated_by": null,
+        "archived": false,
+        "archived_at": null
       }
     ]
   }

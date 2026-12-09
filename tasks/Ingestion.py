@@ -37,6 +37,9 @@ EXPECTED_COLUMNS = [
 
 def load_data(path: str = DATA_PATH) -> pd.DataFrame:
     """Load the raw Telco dataset from CSV."""
+    if not os.path.exists(path):
+        raise FileNotFoundError(f"Dataset not found: {path}")
+        
     df = pd.read_csv(path)
     logger.info("Loaded dataset from %s", path)
     return df
