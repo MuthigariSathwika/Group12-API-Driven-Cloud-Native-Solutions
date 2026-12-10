@@ -10,6 +10,96 @@
     "status": 200,
     "body": [
       {
+        "id": "92a4cb19-f847-4c7a-8b56-ed6638063683",
+        "created": "2026-12-10T05:48:06.527819Z",
+        "updated": "2026-12-10T07:07:37.740879Z",
+        "infra_overrides": {},
+        "name": "group12-telco-dataops",
+        "version_id": "06b1a4fb-6b81-745c-8000-3927cced8c6a",
+        "version": "a1669036",
+        "version_info": {
+          "type": "vcs:git",
+          "version": "a1669036",
+          "url": "https://github.com/susmitha0802/api_driven_assignment1_test.git",
+          "branch": "master",
+          "message": "Added dataset",
+          "commit_sha": "a166903662412e8f5c39ac66b982025dd3e851ca",
+          "repository": "susmitha0802/api_driven_assignment1_test"
+        },
+        "branch": null,
+        "root": null,
+        "base": null,
+        "description": "Orchestrates the full Telco churn DataOps pipeline end to end:\n\n    Ingestion -> BasicStats -> Encoding -> Normalization -> Binning\n        -> ChiSquare -> Correlation -> PearsonCorrelation -> Visualization\n        -> FeatureImportance (Decision Tree + Random Forest)\n\nEach step is a plain, sequential Python function call -- Prefect\ntracks each as a task run automatically, no manual dependency\nwiring required.",
+        "flow_id": "fcf02adc-f79b-48b3-9772-fbfd537d6fdd",
+        "schedule": {
+          "interval": 120.0,
+          "anchor_date": "2026-12-10T07:07:31.849281Z",
+          "timezone": "UTC"
+        },
+        "is_schedule_active": true,
+        "paused": false,
+        "disabled": false,
+        "pending_claim": null,
+        "schedules": [
+          {
+            "id": "704ef314-0cbc-4be7-8295-db79bc012c75",
+            "created": "2026-12-10T07:07:34.676411Z",
+            "updated": "2026-12-10T07:14:25.924469Z",
+            "deployment_id": "92a4cb19-f847-4c7a-8b56-ed6638063683",
+            "schedule": {
+              "interval": 120.0,
+              "anchor_date": "2026-12-10T07:07:31.849281Z",
+              "timezone": "UTC"
+            },
+            "active": true,
+            "last_scheduled_at": "2026-12-10T07:14:25.967314Z",
+            "soonest_scheduled_run": "2026-12-10T07:15:31.849281Z",
+            "latest_scheduled_run": "2026-12-10T09:15:31.849281Z",
+            "max_active_runs": null,
+            "max_scheduled_runs": null,
+            "catchup": false,
+            "parameters": {},
+            "slug": null
+          }
+        ],
+        "concurrency_limit": null,
+        "global_concurrency_limit": null,
+        "concurrency_options": null,
+        "job_variables": {},
+        "parameters": {},
+        "tags": [],
+        "labels": {
+          "prefect.flow.id": "fcf02adc-f79b-48b3-9772-fbfd537d6fdd"
+        },
+        "work_queue_name": null,
+        "work_queue_id": null,
+        "last_polled": "2026-12-10T07:14:57.007795Z",
+        "parameter_openapi_schema": {
+          "type": "object",
+          "title": "Parameters",
+          "properties": {}
+        },
+        "path": ".",
+        "pull_steps": null,
+        "entrypoint": "workflow_telco.py:main_flow",
+        "manifest_path": null,
+        "storage_document_id": null,
+        "infrastructure_document_id": null,
+        "created_by": {
+          "id": "e149cd71-afad-41af-850e-535846886281",
+          "type": "USER",
+          "display_value": "omega5-khitomer"
+        },
+        "updated_by": {
+          "id": "e149cd71-afad-41af-850e-535846886281",
+          "type": "USER",
+          "display_value": "omega5-khitomer"
+        },
+        "work_pool_name": null,
+        "status": "READY",
+        "enforce_parameter_schema": true
+      },
+      {
         "id": "181dc54e-84d1-4b90-b6c4-1ab7f06e3340",
         "created": "2026-12-09T13:50:29.177138Z",
         "updated": "2026-12-09T15:06:19.790268Z",
@@ -76,181 +166,6 @@
         },
         "path": ".",
         "pull_steps": [],
-        "entrypoint": "workflow_telco.py:main_flow",
-        "manifest_path": null,
-        "storage_document_id": null,
-        "infrastructure_document_id": null,
-        "created_by": {
-          "id": "e149cd71-afad-41af-850e-535846886281",
-          "type": "USER",
-          "display_value": "omega5-khitomer"
-        },
-        "updated_by": {
-          "id": "e149cd71-afad-41af-850e-535846886281",
-          "type": "USER",
-          "display_value": "omega5-khitomer"
-        },
-        "work_pool_name": null,
-        "status": "NOT_READY",
-        "enforce_parameter_schema": true
-      },
-      {
-        "id": "249b0592-60a3-47ac-9796-681f5f3366f6",
-        "created": "2026-12-08T19:21:33.936765Z",
-        "updated": "2026-12-09T13:50:51.497401Z",
-        "infra_overrides": {},
-        "name": "telco-dataops-local",
-        "version_id": "06b195c3-4427-7ceb-8000-4e3fbde458f6",
-        "version": "5132e7e3d67a7d0de257a7a8c656b820",
-        "version_info": {
-          "type": "prefect:simple",
-          "version": "5132e7e3d67a7d0de257a7a8c656b820"
-        },
-        "branch": null,
-        "root": null,
-        "base": null,
-        "description": "Orchestrates the full Telco churn DataOps pipeline end to end:\n\n    Ingestion -> BasicStats -> Encoding -> Normalization -> Binning\n        -> ChiSquare -> Correlation -> PearsonCorrelation -> Visualization\n        -> FeatureImportance (Decision Tree + Random Forest)\n\nEach step is a plain, sequential Python function call -- Prefect\ntracks each as a task run automatically, no manual dependency\nwiring required.",
-        "flow_id": "fcf02adc-f79b-48b3-9772-fbfd537d6fdd",
-        "schedule": {
-          "interval": 120.0,
-          "anchor_date": "2026-12-09T13:48:33.449297Z",
-          "timezone": "UTC"
-        },
-        "is_schedule_active": false,
-        "paused": true,
-        "disabled": false,
-        "pending_claim": null,
-        "schedules": [
-          {
-            "id": "ac409087-a1d4-4ff7-acd9-34192331ddb7",
-            "created": "2026-12-09T13:48:36.220638Z",
-            "updated": "2026-12-09T13:49:59.870628Z",
-            "deployment_id": "249b0592-60a3-47ac-9796-681f5f3366f6",
-            "schedule": {
-              "interval": 120.0,
-              "anchor_date": "2026-12-09T13:48:33.449297Z",
-              "timezone": "UTC"
-            },
-            "active": true,
-            "last_scheduled_at": null,
-            "soonest_scheduled_run": null,
-            "latest_scheduled_run": null,
-            "max_active_runs": null,
-            "max_scheduled_runs": null,
-            "catchup": false,
-            "parameters": {},
-            "slug": null
-          }
-        ],
-        "concurrency_limit": null,
-        "global_concurrency_limit": null,
-        "concurrency_options": null,
-        "job_variables": {},
-        "parameters": {},
-        "tags": [],
-        "labels": {
-          "prefect.flow.id": "fcf02adc-f79b-48b3-9772-fbfd537d6fdd"
-        },
-        "work_queue_name": null,
-        "work_queue_id": null,
-        "last_polled": "2026-12-09T13:49:51.421593Z",
-        "parameter_openapi_schema": {
-          "type": "object",
-          "title": "Parameters",
-          "properties": {}
-        },
-        "path": ".",
-        "pull_steps": null,
-        "entrypoint": "workflow_telco.py:main_flow",
-        "manifest_path": null,
-        "storage_document_id": null,
-        "infrastructure_document_id": null,
-        "created_by": {
-          "id": "e149cd71-afad-41af-850e-535846886281",
-          "type": "USER",
-          "display_value": "omega5-khitomer"
-        },
-        "updated_by": {
-          "id": "e149cd71-afad-41af-850e-535846886281",
-          "type": "USER",
-          "display_value": "omega5-khitomer"
-        },
-        "work_pool_name": null,
-        "status": "NOT_READY",
-        "enforce_parameter_schema": true
-      },
-      {
-        "id": "dd71c539-cf83-4ee7-90af-3d1d1ca7985c",
-        "created": "2026-12-09T17:55:09.556907Z",
-        "updated": "2026-12-09T19:05:58.869421Z",
-        "infra_overrides": {},
-        "name": "telco-dataops-test2",
-        "version_id": "06b199fd-6886-71e9-8000-65899ed7e457",
-        "version": "dc1cd16d",
-        "version_info": {
-          "type": "vcs:git",
-          "version": "dc1cd16d",
-          "url": "https://github.com/susmitha0802/api_driven_assignment1_test.git",
-          "branch": "master",
-          "message": "Created workflow",
-          "commit_sha": "dc1cd16d5a6ee3699728bf600663a9075d1b9227",
-          "repository": "susmitha0802/api_driven_assignment1_test"
-        },
-        "branch": null,
-        "root": null,
-        "base": null,
-        "description": "Orchestrates the full Telco churn DataOps pipeline end to end:\n\n    Ingestion -> BasicStats -> Encoding -> Normalization -> Binning\n        -> ChiSquare -> Correlation -> PearsonCorrelation -> Visualization\n        -> FeatureImportance (Decision Tree + Random Forest)\n\nEach step is a plain, sequential Python function call -- Prefect\ntracks each as a task run automatically, no manual dependency\nwiring required.",
-        "flow_id": "fcf02adc-f79b-48b3-9772-fbfd537d6fdd",
-        "schedule": {
-          "interval": 120.0,
-          "anchor_date": "2026-12-09T18:37:07.709106Z",
-          "timezone": "UTC"
-        },
-        "is_schedule_active": true,
-        "paused": false,
-        "disabled": false,
-        "pending_claim": null,
-        "schedules": [
-          {
-            "id": "01982696-cbe8-46e0-9022-9a00dc80ef7a",
-            "created": "2026-12-09T18:37:10.487572Z",
-            "updated": "2026-12-09T19:05:34.751841Z",
-            "deployment_id": "dd71c539-cf83-4ee7-90af-3d1d1ca7985c",
-            "schedule": {
-              "interval": 120.0,
-              "anchor_date": "2026-12-09T18:37:07.709106Z",
-              "timezone": "UTC"
-            },
-            "active": true,
-            "last_scheduled_at": "2026-12-09T19:05:34.795117Z",
-            "soonest_scheduled_run": "2026-12-09T19:07:07.709105Z",
-            "latest_scheduled_run": "2026-12-09T21:07:07.709105Z",
-            "max_active_runs": null,
-            "max_scheduled_runs": null,
-            "catchup": false,
-            "parameters": {},
-            "slug": null
-          }
-        ],
-        "concurrency_limit": null,
-        "global_concurrency_limit": null,
-        "concurrency_options": null,
-        "job_variables": {},
-        "parameters": {},
-        "tags": [],
-        "labels": {
-          "prefect.flow.id": "fcf02adc-f79b-48b3-9772-fbfd537d6fdd"
-        },
-        "work_queue_name": null,
-        "work_queue_id": null,
-        "last_polled": "2026-12-09T19:04:58.828382Z",
-        "parameter_openapi_schema": {
-          "type": "object",
-          "title": "Parameters",
-          "properties": {}
-        },
-        "path": ".",
-        "pull_steps": null,
         "entrypoint": "workflow_telco.py:main_flow",
         "manifest_path": null,
         "storage_document_id": null,

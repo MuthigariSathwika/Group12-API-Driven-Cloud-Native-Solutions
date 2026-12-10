@@ -172,6 +172,5 @@ def main_flow():
     logger.info("Telco churn DataOps pipeline complete")
 
 if __name__ == "__main__":
-    # Serve the flow as a long-running process on a schedule (matches
-    # the interval declared in prefect.yaml for Cloud deployments).
-    main_flow.serve(name="telco-dataops-test2", interval=120)
+    # Serve the flow as a long-running process on a schedule
+    main_flow.serve(name="group12-telco-dataops", interval=120)
